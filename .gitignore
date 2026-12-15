@@ -1,0 +1,18 @@
+# Build Maven
+target/
+out/
+
+# Compilation
+*.class
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Secrets locaux : ne jamais publier les identifiants MySQL
+src/main/resources/config.properties
+
+# Système
+.DS_Store
+Thumbs.db
